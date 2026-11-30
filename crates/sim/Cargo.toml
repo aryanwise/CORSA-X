@@ -1,0 +1,11 @@
+[package]
+name = "sim"
+description = "Pure deterministic 500 Hz open-wheel racing simulation (zero rendering dependencies)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+glam = { version = "0.33", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

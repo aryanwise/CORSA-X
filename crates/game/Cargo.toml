@@ -1,0 +1,16 @@
+[package]
+name = "game"
+description = "CORSA-X Bevy 3D open-wheel racing client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "corsa-x"
+path = "src/main.rs"
+
+[dependencies]
+bevy = { version = "0.20.1", default-features = false, features = ["3d"] }
+bevy_egui = "0.43.1"
+glam = "0.33"
+sim = { path = "../sim" }

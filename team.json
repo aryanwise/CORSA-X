@@ -1,0 +1,39 @@
+{
+  "team_name": "Scuderia Corsa-X",
+  "primary_color": [
+    216,
+    26,
+    36
+  ],
+  "secondary_color": [
+    22,
+    24,
+    30
+  ],
+  "accent_color": [
+    244,
+    198,
+    56
+  ],
+  "aero_wing_angle": 0.5,
+  "drivers": [
+    {
+      "name": "Aryan Driver 1",
+      "number": 11,
+      "helmet_color": [
+        244,
+        246,
+        250
+      ]
+    },
+    {
+      "name": "L. Vance",
+      "number": 27,
+      "helmet_color": [
+        34,
+        182,
+        240
+      ]
+    }
+  ]
+}
